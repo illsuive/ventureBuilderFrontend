@@ -11,8 +11,8 @@ export default function Login() {
 
   const [loading, setLoading] = useState(false);
   const [formData, setFormData] = useState({
-    email: 'butolagautam721@gmail.com',
-    password: 'qwerty',
+    email: '',
+    password: '',
   });
 
   const handleSubmit = async (e) => {
